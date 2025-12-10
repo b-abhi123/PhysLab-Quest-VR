@@ -1,0 +1,176 @@
+{
+  "Electricity": [
+    {
+      "question": "Calculate the electrical power supplied to a 12V electrical heater when the current passing through it is 3.0A.",
+      "options": ["12", "48", "36", "0"],
+      "answer": 2
+    },
+    {
+      "question": "A 10V lamp has a current of 2.5A passing through it. What is the electrical power being consumed by the lamp?",
+      "options": ["25", "5", "0.5", "0.25"],
+      "answer": 0
+    },
+    {
+      "question": "When I increase the resistance of my circuit for the same current and voltage, what happens to the power?",
+      "options": ["Increases", "Decreases", "No change", "None"],
+      "answer": 1
+    },
+    {
+      "question": "I have a new television and on the sticker it says 690W, 230V. What current should I expect my new television to take?",
+      "options": ["130A", "0.333A", "3A", "2A"],
+      "answer": 1
+    },
+    {
+      "question": "What is the relation between Voltage (V) and Current (I)?",
+      "options": ["V=I/R", "V=IR", "V=RI^2", "V=R"],
+      "answer": 1
+    }
+  ],
+
+  "Pendulum": [
+    {
+      "question": "What is the relation between the time period (T) and mass (m) of the bob?",
+      "options": ["T=1/m", "T=m", "T=m^2*g/L", "Independent"],
+      "answer": 3
+    },
+    {
+      "question": "How is the time period and length of a pendulum system related?",
+      "options": ["T=2π√(L/g)", "T=2π(L/g)", "T=πg/L", "T=πL"],
+      "answer": 0
+    },
+    {
+      "question": "What is the time period (T) of a pendulum system of length L=g on Earth?",
+      "options": ["T=π", "T=2π", "T=√(2π)", "T=π/2"],
+      "answer": 1
+    },
+    {
+      "question": "What is the condition for the time period of the pendulum to be always equal to 2π?",
+      "options": ["L=g", "L=√g", "No relation", "L=1/g"],
+      "answer": 0
+    }
+  ],
+
+  "Gravity": [
+    {
+      "question": "What kind of force is gravitation?",
+      "options": ["Repulsive", "Attractive", "Depends on the distance between two objects", "Depends on the mass"],
+      "answer": 1
+    },
+    {
+      "question": "How is the gravitational force related to two masses m1 and m2?",
+      "options": [
+        "Directly proportional to the product m1m2",
+        "Directly proportional to m1",
+        "Inversely proportional to m1",
+        "Inversely proportional to the product m1m2"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the relationship between gravitational force and distance between two masses?",
+      "options": [
+        "Inversely proportional to the square of the distance between their centers",
+        "Inversely proportional to the square of the distance between their edges",
+        "Directly proportional to the square of the distance between their centers",
+        "Directly proportional to the distance"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is a necessary condition for a gravitational force to exist between two objects?",
+      "options": ["At least one mass", "At least two masses", "Infinite distance between two masses", "No mass"],
+      "answer": 1
+    }
+  ],
+
+  "Projectile Motion": [
+    {
+      "question": "How is the range (horizontal distance) travelled by an object related to its mass?",
+      "options": ["R ∝ m^2", "R ∝ m", "No relation", "R ∝ 1/m"],
+      "answer": 2
+    },
+    {
+      "question": "In what direction is the net force acting on a projectile during its flight (ignoring air resistance)?",
+      "options": ["Upwards", "Downwards", "To the left", "Opposite to its direction of motion"],
+      "answer": 1
+    },
+    {
+      "question": "What defines a projectile motion?",
+      "options": [
+        "Constant vertical acceleration and constant horizontal velocity",
+        "Constant horizontal velocity",
+        "Constant vertical velocity",
+        "Constant horizontal acceleration"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the range (horizontal distance) covered by a body when shot directly upwards?",
+      "options": [
+        "0",
+        "Initial speed × time taken to reach maximum height",
+        "Half the vertical distance travelled",
+        "Horizontal velocity × 2 × time to reach maximum height"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the range (horizontal distance) covered by a body when shot at an angle from the ground?",
+      "options": [
+        "Horizontal velocity × 2 × time to reach maximum height",
+        "Initial speed × time taken to reach maximum height",
+        "Half the vertical distance travelled",
+        "0"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the initial vertical velocity for a mass shot at an angle θ from the ground at speed v?",
+      "options": ["v", "v sinθ", "v cosθ", "v sin(90°−θ)"],
+      "answer": 1
+    },
+    {
+      "question": "What is the initial horizontal velocity for a mass shot at an angle θ from the ground at speed v?",
+      "options": ["v", "v sinθ", "v cosθ", "v cos(90°−θ)"],
+      "answer": 2
+    },
+    {
+      "question": "What is the final horizontal velocity for a projectile just before it hits the ground (ignoring air resistance)?",
+      "options": ["v−v cosθ", "v sinθ", "v cosθ", "v cos(90°−θ)−g·t"],
+      "answer": 2
+    },
+    {
+      "question": "Which equation of motion governs the vertical velocity of an object during its motion in air?",
+      "options": ["v = u + at", "v = m·v", "v = u cosθ·t", "v = u t sin(90°−θ)"],
+      "answer": 0
+    }
+  ],
+
+  "Collision": [
+    {
+      "question": "Which of the following is NOT implied by the law of conservation of momentum?",
+      "options": [
+        "Initial momentum = Final momentum",
+        "Initial momentum − Final momentum = 0",
+        "Final momentum − Initial momentum = 0",
+        "Initial momentum − Final momentum = 2"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the definition of momentum?",
+      "options": ["mass × velocity", "mass × radius", "mass^2 × velocity", "mass × velocity^2"],
+      "answer": 0
+    },
+    {
+      "question": "What is conserved in an elastic collision?",
+      "options": ["Energy", "Momentum", "Energy and momentum", "No conservation"],
+      "answer": 2
+    },
+    {
+      "question": "What is conserved in an inelastic collision?",
+      "options": ["Energy", "Momentum", "Energy and momentum", "No conservation"],
+      "answer": 1
+    }
+  ]
+}

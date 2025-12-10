@@ -1,0 +1,13 @@
+# OS / EDITOR
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# NODE DEPENDENCIES
+node_modules/
+
+#Logs
+npm_debug.log*
+yarn-debug.log*
+pnpm-debug.log*
